@@ -1,0 +1,15 @@
+# Archivos compilados y ejecutables
+build/
+build-*/
+*.AppImage
+*.o
+*.so
+
+# Carpetas de despliegue y empaquetado (muy pesadas)
+App/
+Aplicacion Oficial/
+ptototipo/build/
+
+# Archivos de configuración del editor
+*.user
+.cache/
